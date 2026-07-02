@@ -1,0 +1,19 @@
+{
+  "name": "Siyu 的线上中医",
+  "short_name": "线上中医",
+  "description": "记录身体信号，温和选择今天的养生方式。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#47715f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
